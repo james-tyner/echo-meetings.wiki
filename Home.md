@@ -5,7 +5,7 @@
 ## Set Up Development Environment
 Launch GitHub Desktop and Open terminal
 
-### Vue
+### Vue (Front-End)
 `cd vue` - to enter vue folder
 
 Create a `.env` file inside `vue` folder
@@ -22,10 +22,10 @@ To end press `Control + C`
 
 **To run the server next time, enter `vue` folder and `npm run server`**
 
-### NodeJS
+### NodeJS (Back-End)
 `cd ..` - Go back to the previous folder
 
-`cd node ` - to enter vue folder
+`cd node` - to enter vue folder
 
 Create a `.env` file inside `node` folder
 
@@ -45,4 +45,3 @@ To end press `Control + C`
 **To run the server next time, enter `node` folder and `npm run debug`**
 
 ## Deployment
-
