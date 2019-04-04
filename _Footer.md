@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/james-tyner/echo-meetings/develop/archive/assets/Logo%20on%20White.svg)
