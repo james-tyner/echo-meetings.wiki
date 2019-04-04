@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/james-tyner/echo-meetings/develop/archive/assets/Logo%20on%20White.svg)
 
+### Contents
+
 [Get Started](https://github.com/james-tyner/echo-meetings/wiki)
 
 [API Spec](https://github.com/james-tyner/echo-meetings/wiki/API-Spec)
@@ -10,7 +12,7 @@
 
 [Endpoints](https://github.com/james-tyner/echo-meetings/wiki/Endpoints)
 
-*Created by:*
+### Creators
 
 [Mars Tan](https://github.com/TANJX)
 
