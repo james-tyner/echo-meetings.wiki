@@ -1,6 +1,7 @@
 ![](https://raw.githubusercontent.com/james-tyner/echo-meetings/develop/archive/assets/Logo%20on%20White.svg)
 
 *Created by:*
+
 [Mars Tan](https://github.com/TANJX)
 
 [James Tyner](https://github.com/james-tyner)
