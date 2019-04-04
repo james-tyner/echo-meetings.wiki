@@ -2,15 +2,47 @@
 
 ![echo](https://raw.githubusercontent.com/james-tyner/echo-meetings/develop/archive/assets/Logo%20on%20White.svg)
 
-Open terminal
+## Set Up Development Environment
+Launch GitHub Desktop and Open terminal
 
-`npm install`
-
-## Development
 ### Vue
-`npm run serve`
+`cd vue` - to enter vue folder
+
+Create a `.env` file inside `vue` folder
+
+```
+VUE_APP_BACK_URL='http://localhost:3000'
+```
+
+`npm install` - install npm packages
+
+**`npm run serve`** - run the front-end server
+
+To end press `Control + C`
+
+**To run the server next time, enter `vue` folder and `npm run server`**
 
 ### NodeJS
-`npm run debug`
+`cd ..` - Go back to the previous folder
+
+`cd node ` - to enter vue folder
+
+Create a `.env` file inside `node` folder
+
+```
+MONGO_URL='ASK_MARS'
+clientID='ASK_MARS'
+clientSecret='ASK_MARS'
+FRONT_URL='http://localhost:8080'
+```
+
+`npm install` - install npm packages
+
+**`npm run debug`** - run the front-end server
+
+To end press `Control + C`
+
+**To run the server next time, enter `node` folder and `npm run debug`**
 
 ## Deployment
+
