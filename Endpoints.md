@@ -42,7 +42,7 @@ Example request body:
 
 Authentication required, will return a Team
 
-Required fields: name
+Required fields: name, color
 
 Optional fields: description, body, members as an array of Strings
 
