@@ -49,7 +49,7 @@ Optional fields: description, body, members as an array of Strings
 ##### Update Team
 `PUT /api/team/:team_id`
 
-Optional fields: name, description, body, members
+Optional fields: name, description, members
 
 ##### Delete Team
 `DELETE /api/team/:team_id`
