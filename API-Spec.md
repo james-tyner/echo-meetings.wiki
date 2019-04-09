@@ -107,14 +107,48 @@
     "name": "",
     "description": "",
     "due": "1553479225106",
-    "status": 1
+    "status": 1,
+    "team": {
+      "id": "",
+      "name": "Team Echo",
+      "color": "green",
+      "description": "",
+      "members": [{
+        "name": "Tommy Trojan",
+        "username": "trojan.echo",
+        "email": "trojan@usc.edu",
+        "image": null
+      }, {
+        "name": "Mars Tan",
+        "username": "mars.tanjx",
+        "email": "jianxuat@usc.edu",
+        "image": null
+      }]
+    }
   },
   {
     "id": 2,
     "name": "",
     "description": "",
     "due": "1553479225106",
-    "status": 2
+    "status": 2,
+    "team": {
+      "id": "",
+      "name": "Team Echo",
+      "color": "green",
+      "description": "",
+      "members": [{
+        "name": "Tommy Trojan",
+        "username": "trojan.echo",
+        "email": "trojan@usc.edu",
+        "image": null
+      }, {
+        "name": "Mars Tan",
+        "username": "mars.tanjx",
+        "email": "jianxuat@usc.edu",
+        "image": null
+      }]
+    }
   }
 ]
 // statuses: 1 = upcoming, 2 = in progress, 3 = complete
