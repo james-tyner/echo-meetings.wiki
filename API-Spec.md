@@ -101,15 +101,23 @@
 
 #### Task
 ```json
-{
-  "task": {
-    "id": "",
+[
+  {
+    "id": 1,
     "name": "",
     "description": "",
     "due": "1553479225106",
-    "status": "1"
+    "status": 1
+  },
+  {
+    "id": 2,
+    "name": "",
+    "description": "",
+    "due": "1553479225106",
+    "status": 2
   }
-}
+]
+// statuses: 1 = upcoming, 2 = in progress, 3 = complete
 ```
 
 #### Errors and Status Codes
