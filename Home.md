@@ -11,7 +11,7 @@ Launch GitHub Desktop and Open terminal
 Create a `.env` file inside `vue` folder
 
 ```
-VUE_APP_BACK_URL='http://localhost:3000'
+VUE_APP_BACK_URL='http://localhost:3000/api'
 SENDGRID_API_KEY='ASK JAMES'
 ```
 
