@@ -16,7 +16,7 @@
 
 #### Team
 ```json
-{
+[
   "team": {
     "id": "",
     "name": "Team Echo",
@@ -34,7 +34,7 @@
       "image": null
     }]
   }
-}
+]
 ```
 
 #### Meeting
