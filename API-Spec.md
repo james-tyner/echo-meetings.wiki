@@ -47,33 +47,35 @@
     "username": "trojan.echo",
     "email": "trojan@usc.edu",
     "avatar": null
-    }, {
+    }, 
+    {
       "name": "Mars Tan",
       "username": "mars.tanjx",
       "email": "jianxuat@usc.edu",
       "avatar": null
-      }],
-      "agendas": [],
-      "team": {
-        "id": "",
-        "name": "Team Echo",
-        "color": "green",
-        "description": "",
-        "members": [{
-          "name": "Tommy Trojan",
-          "username": "trojan.echo",
-          "email": "trojan@usc.edu",
-          "avatar": null
-          }, {
-            "name": "Mars Tan",
-            "username": "mars.tanjx",
-            "email": "jianxuat@usc.edu",
-            "avatar": null
-            }]
-          },
-          "start": "1553479225106",
-          "end": "1553480225106"
-        }
+    }],
+    "agendas": [],
+    "team": {
+      "id": "",
+      "name": "Team Echo",
+      "color": "green",
+      "description": "",
+      "members": [{
+        "name": "Tommy Trojan",
+        "username": "trojan.echo",
+        "email": "trojan@usc.edu",
+        "avatar": null
+      }, 
+      {
+        "name": "Mars Tan",
+        "username": "mars.tanjx",
+        "email": "jianxuat@usc.edu",
+        "avatar": null
+      }]
+    },
+    "start": "1553479225106",
+    "end": "1553480225106"
+  }
 ```
 
 #### Agenda (nested in meeting)
@@ -89,8 +91,8 @@
     "description": "",
     "due": "1553479225106",
     "status": "1"
-    }]
-  }
+  }]
+}
 ```
 
 #### Task
@@ -109,23 +111,24 @@
       "name": "Mars Tan",
       "username": "mars.tanjx",
       "avatar": "https://randomuser.me/api/portraits/thumb/men/62.jpg"
-      }],
-      "team":{
-        "id": 1,
-        "color":"blue",
-        "name": "Team Echo",
-        "description": "This team isn't even real.",
-        "members": [{
-          "name": "Tommy Trojan",
-          "username": "trojan.echo",
-          "avatar": "https://randomuser.me/api/portraits/thumb/women/65.jpg"
-          }, {
-            "name": "Mars Tan",
-            "username": "mars.tanjx",
-            "avatar": "https://randomuser.me/api/portraits/thumb/men/62.jpg"
-            }]
-          }
-        }
+    }],
+    "team":{
+      "id": 1,
+      "color":"blue",
+      "name": "Team Echo",
+      "description": "This team isn't even real.",
+      "members": [{
+        "name": "Tommy Trojan",
+        "username": "trojan.echo",
+        "avatar": "https://randomuser.me/api/portraits/thumb/women/65.jpg"
+      }, 
+      {
+        "name": "Mars Tan",
+        "username": "mars.tanjx",
+        "avatar": "https://randomuser.me/api/portraits/thumb/men/62.jpg"
+      }]
+    }
+}
 // statuses: 1 = upcoming, 2 = in progress, 3 = complete
 ```
 
