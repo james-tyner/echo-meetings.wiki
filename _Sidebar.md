@@ -12,6 +12,8 @@
 
 [Endpoints](https://github.com/james-tyner/echo-meetings/wiki/Endpoints)
 
+[Sending emails](https://github.com/james-tyner/echo-meetings/wiki/Sending-emails-with-SendGrid)
+
 ### Creators
 
 [Mars Tan](https://github.com/TANJX)
