@@ -12,6 +12,7 @@ Create a `.env` file inside `vue` folder
 
 ```
 VUE_APP_BACK_URL='http://localhost:3000'
+SENDGRID_API_KEY='ASK JAMES'
 ```
 
 `npm install` - install npm packages
