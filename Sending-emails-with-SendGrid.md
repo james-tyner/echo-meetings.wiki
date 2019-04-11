@@ -90,44 +90,25 @@ const msg = {
 ## Team invite codes
 ```js
 const msg = {
-  "from":{
-    "name":"Mars Tan"
-    "email":"jianxuat@usc.edu"
-  },
-  "personalizations":[
-    {
-      "to":[
-        {
-          "name":NEW MEMBER NAME
-          "email":NEW MEMBER EMAIL
-        }
-      ],
-      "dynamic_template_data":{
-        "team":{
-          "id": 1,
-          "color": TEAM COLOR,
-          "name": TEAM NAME,
-          "description": TEAM DESCRIPTION,
-          "members": [{
-            "name": "Tommy Trojan",
-            "username": "trojan.echo",
-            "avatar": "https://randomuser.me/api/portraits/thumb/women/65.jpg"
-          }, {
+          "from": {
             "name": "Mars Tan",
-            "username": "mars.tanjx",
-            "avatar": "https://randomuser.me/api/portraits/thumb/men/62.jpg"
-          }]
-        },
-        "invite_code":INVITE CODE,
-        "inviter":{
-          "name": NAME OF PERSON WHO INVITED,
-          "username": nullable,
-          "email": nullable,
-          "avatar": IMAGE OF PERSON WHO INVITED
-        }
-      }
-    }
-  ],
-  "template_id":TEMPLATE_ID - ASK JAMES
-};
+            "email": "jianxuat@usc.edu"
+          },
+          "personalizations": [
+            {
+              "to": [
+                {
+                  "name": email,
+                  "email": email
+                }
+              ],
+              "dynamic_template_data": {
+                "team": team,
+                "invite_code": process.env.FRONT_URL + "/?invite="+invitation.code,
+                "inviter": user
+              }
+            }
+          ],
+          "template_id": process.env.INVITATION_TEMPLATE
+        };
 ```
