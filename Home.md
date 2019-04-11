@@ -15,7 +15,7 @@ VUE_APP_BACK_URL='http://localhost:3000/api'
 SENDGRID_API_KEY='ASK JAMES'
 ```
 
-`npm install --save` - install npm packages
+`npm install` - install npm packages
 
 **`npm run serve`** - run the front-end server
 
@@ -37,7 +37,7 @@ clientSecret='ASK_MARS'
 FRONT_URL='http://localhost:8080'
 ```
 
-`npm install --save` - install npm packages
+`npm install` - install npm packages
 
 **`npm run debug`** - run the front-end server
 
