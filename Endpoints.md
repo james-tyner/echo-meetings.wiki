@@ -1,7 +1,7 @@
 Every request is scoped and requires authentication except login
 
-#### Team
-##### Get all Teams
+## Team
+### Get all Teams
 `GET /api/team`
 
 Example response:
@@ -24,7 +24,7 @@ Example response:
 }
 ```
 
-##### Create a Team
+### Create a Team
 `POST /api/team`
 
 Example request body:
@@ -46,16 +46,16 @@ Required fields: name, color
 
 Optional fields: description, body, members as an array of Strings
 
-##### Update Team
+### Update Team
 `PUT /api/team/:team_id`
 
 Optional fields: name, description, members
 
-##### Delete Team
+### Delete Team
 `DELETE /api/team/:team_id`
 
-#### Meeting
-##### Get all Meetings
+## Meeting
+### Get all Meetings
 `GET /api/meeting`
 
 Example response:
@@ -104,7 +104,7 @@ Example response:
 }
 ```
 
-##### Create Meeting
+### Create Meeting
 `POST /api/meeting`
 
 Example request body:
@@ -132,16 +132,59 @@ Required fields: title, time, team
 
 Optional fields: location, invitees
 
-##### Update Meeting
+### Update Meeting
 `PUT /api/meeting/:meeting_id`
 
 Optional fields: title, time, location, invitees
 
-##### Delete Meeting
+### Delete Meeting
 `DELETE /api/meeting/:meeting_id`
 
-#### Task
-##### Get all Tasks
+## Agenda
+### Get all Agendas
+Use `GET /api/meeting`
+
+### Create Agenda
+`POST /api/meeting/:meeting_id/agenda`
+
+Example request body:
+
+```json
+{
+  "agenda": {
+    "title": "",
+    "description": "",
+    "notes": "",
+    "tasks": [{
+      "name": "",
+      "description": "",
+      "due": "1553479225106",
+      "status": "1"
+    }]
+  }
+}
+```
+
+Authentication required, will return an Agenda
+
+Required fields: title
+
+Optional fields: description, notes, tasks
+
+### Update Agenda
+`PUT /api/meeting/:meeting_id/agenda/:agenda_id`
+
+Authentication required, will return an Agenda
+
+Optional fields: title, description, notes, tasks
+
+### Delete Agenda
+`DELETE /api/meeting/:meeting_id/agenda/:agenda_id`
+
+Authentication required, will return an Agenda
+
+## Task
+### Get all Tasks
 `GET /api/task​`
 
 Example response:
@@ -158,7 +201,7 @@ Example response:
 }
 ```
 
-##### Update Task
+### Update Task
 `PUT /api/task/:task_id​`
 
 ```json
