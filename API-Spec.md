@@ -1,4 +1,3 @@
-## API Spec
 ### JSON Objects returned by API
 #### User
 ```json
