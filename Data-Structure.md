@@ -5,9 +5,9 @@ Everything has a unique ID and is assigned to it automatically.
 
 ### User
 - name
-- username
-- password (encrypted)
+- google_id
 - email
+- avatar
 
 ### Team
 - name
