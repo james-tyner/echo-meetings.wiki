@@ -1,6 +1,7 @@
 # Token header
 Add custom header in your request: 
-Authorization: Token {token}
+
+`Authorization: Token {token}`
 
 # Flow
 1. `/login` User clicks Google Login button
