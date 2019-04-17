@@ -1,3 +1,7 @@
+# Token header
+Add custom header in your request: 
+Authorization: Token {token}
+
 # Flow
 1. `/login` User clicks Google Login button
 2. `/api/auth/google` Redirect to Google, user logins using Google
